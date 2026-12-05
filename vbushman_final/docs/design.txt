@@ -1,0 +1,3 @@
+Personal Budget Tracker – Purpose Statement
+
+The purpose of this program is to help users track their personal expenses and better manage their spending. Users will be able to add, view, update, and delete expenses. Each expense will include a name, amount, date, category, and payment method. The program will use an SQLite database to store expense information and provide spending totals, averages, and category summaries to help users understand their spending habits.
